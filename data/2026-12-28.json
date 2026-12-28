@@ -1,0 +1,880 @@
+{
+ "date": "2026-12-28",
+ "ai_rank": {
+  "new_projects": [
+   {
+    "full_name": "marina-kaya2000/litserve",
+    "name": "litserve",
+    "desc": "LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.",
+    "stars": 437,
+    "lang": "Rust",
+    "url": "https://github.com/marina-kaya2000/litserve",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "pixelgood8656/devika",
+    "name": "devika",
+    "desc": "For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your mach",
+    "stars": 436,
+    "lang": "Rust",
+    "url": "https://github.com/pixelgood8656/devika",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "coolriversync/mirascope",
+    "name": "mirascope",
+    "desc": "Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows ",
+    "stars": 434,
+    "lang": "Rust",
+    "url": "https://github.com/coolriversync/mirascope",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "moysesinsan23/clickup-full-bajaren",
+    "name": "clickup-full-bajaren",
+    "desc": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+    "stars": 132,
+    "lang": "HTML",
+    "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+    "created": "2026-12-25"
+   },
+   {
+    "full_name": "vixhal-baraiya/microgpt-blood",
+    "name": "microgpt-blood",
+    "desc": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+    "stars": 130,
+    "lang": null,
+    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "Tech-Side-Quest/phantom",
+    "name": "phantom",
+    "desc": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
+    "stars": 25,
+    "lang": "Python",
+    "url": "https://github.com/Tech-Side-Quest/phantom",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "openpol-world/openpol",
+    "name": "openpol",
+    "desc": "The digital police that belongs to everyone. We are building the world's greatest AI to fight crime and protect people, in the real world and online. Enter the ",
+    "stars": 7,
+    "lang": "JavaScript",
+    "url": "https://github.com/openpol-world/openpol",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "Seizmann/niuna",
+    "name": "niuna",
+    "desc": "An AI code-review bot for GitHub pull requests.",
+    "stars": 5,
+    "lang": "Go",
+    "url": "https://github.com/Seizmann/niuna",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "caiolucass/JobPulse",
+    "name": "JobPulse",
+    "desc": "Job searching with position-specific resumes: installable app, MCP kit for career operations, and any AI.",
+    "stars": 5,
+    "lang": "JavaScript",
+    "url": "https://github.com/caiolucass/JobPulse",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "QianMeixia/VRO",
+    "name": "VRO",
+    "desc": "VRO · 灯火研究所｜面向授权源码的 AI 安全研究系统。灯火图持续拓展研究视野，缝线师连接散落的线索。这里分享设计思路和中文介绍视频。",
+    "stars": 3,
+    "lang": null,
+    "url": "https://github.com/QianMeixia/VRO",
+    "created": "2026-12-25"
+   }
+  ],
+  "star_growth": [
+   {
+    "full_name": "openai/whisper",
+    "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "stars": 116277,
+    "delta": 491,
+    "url": "https://github.com/openai/whisper"
+   },
+   {
+    "full_name": "comfyanonymous/ComfyUI",
+    "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local infer",
+    "stars": 153435,
+    "delta": 226,
+    "url": "https://github.com/Comfy-Org/ComfyUI"
+   },
+   {
+    "full_name": "ggerganov/llama.cpp",
+    "desc": "LLM inference in C/C++",
+    "stars": 140987,
+    "delta": 135,
+    "url": "https://github.com/ggml-org/llama.cpp"
+   },
+   {
+    "full_name": "ollama/ollama",
+    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "stars": 191625,
+    "delta": 103,
+    "url": "https://github.com/ollama/ollama"
+   },
+   {
+    "full_name": "huggingface/transformers",
+    "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and ",
+    "stars": 170421,
+    "delta": 57,
+    "url": "https://github.com/huggingface/transformers"
+   },
+   {
+    "full_name": "langchain-ai/langchain",
+    "desc": "The agent engineering platform.",
+    "stars": 151263,
+    "delta": 39,
+    "url": "https://github.com/langchain-ai/langchain"
+   },
+   {
+    "full_name": "AUTOMATIC1111/stable-diffusion-webui",
+    "desc": "Stable Diffusion web UI",
+    "stars": 165534,
+    "delta": 12,
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+   },
+   {
+    "full_name": "assafelovic/gpt-researcher",
+    "desc": "An autonomous agent that conducts deep research on any data using any LLM providers",
+    "stars": 31370,
+    "delta": 10,
+    "url": "https://github.com/assafelovic/gpt-researcher"
+   },
+   {
+    "full_name": "FlowiseAI/Flowise",
+    "desc": "Build AI Agents, Visually",
+    "stars": 55631,
+    "delta": 9,
+    "url": "https://github.com/FlowiseAI/Flowise"
+   },
+   {
+    "full_name": "black-forest-labs/flux",
+    "desc": "Official inference repo for FLUX.1 models",
+    "stars": 26117,
+    "delta": 4,
+    "url": "https://github.com/black-forest-labs/flux"
+   }
+  ],
+  "trending_models": [
+   {
+    "id": "Qwen/Qwen3.8-27B",
+    "likes": 21654,
+    "downloads": 3139768,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+   },
+   {
+    "id": "Lightricks/LTX-2.5",
+    "likes": 17606,
+    "downloads": 3776294,
+    "pipeline": "image-to-video",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+   },
+   {
+    "id": "black-forest-labs/FLUX.1-dev",
+    "likes": 16410,
+    "downloads": 235939,
+    "pipeline": "text-to-image",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-R1",
+    "likes": 13746,
+    "downloads": 2411003,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+   },
+   {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "likes": 11972,
+    "downloads": 567520,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   },
+   {
+    "id": "moonshotai/Kimi-K3",
+    "likes": 11912,
+    "downloads": 310496,
+    "pipeline": "image-text-to-text",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3"
+   },
+   {
+    "id": "facebook/sam3",
+    "likes": 9631,
+    "downloads": 923622,
+    "pipeline": "mask-generation",
+    "url": "https://huggingface.co/facebook/sam3"
+   },
+   {
+    "id": "meta-llama/Llama-3.1-8B-Instruct",
+    "likes": 8549,
+    "downloads": 3286821,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+   },
+   {
+    "id": "stabilityai/stable-diffusion-xl-base-1.0",
+    "likes": 8507,
+    "downloads": 5008402,
+    "pipeline": "text-to-image",
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+   },
+   {
+    "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "likes": 8255,
+    "downloads": 449901,
+    "pipeline": "text-generation",
+    "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct"
+   }
+  ]
+ },
+ "lang_trending": {
+  "Python": [
+   {
+    "full_name": "cihataykas/talktofit-3d-exercises",
+    "name": "talktofit-3d-exercises",
+    "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+    "stars": 1303,
+    "lang": "Python",
+    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "adaptyteam/paywall-expert",
+    "name": "paywall-expert",
+    "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "stars": 1239,
+    "lang": "Python",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "khang99kl/ai-pentest",
+    "name": "ai-pentest",
+    "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "stars": 1197,
+    "lang": "Python",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+    "name": "hybrid-cls-v2",
+    "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+    "stars": 1080,
+    "lang": "Python",
+    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "created": "2026-12-25"
+   },
+   {
+    "full_name": "context-dot-dev/slopsans",
+    "name": "slopsans",
+    "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+    "stars": 718,
+    "lang": "Python",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "zeeekh35k/deepseek-pojia",
+    "name": "deepseek-pojia",
+    "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+    "stars": 708,
+    "lang": "Python",
+    "url": "https://github.com/zeeekh35k/deepseek-pojia",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "ashhart/HKV",
+    "name": "HKV",
+    "desc": "HorizonKV",
+    "stars": 676,
+    "lang": "Python",
+    "url": "https://github.com/ashhart/HKV",
+    "created": "2026-12-26"
+   },
+   {
+    "full_name": "OnlyTerp/TerpPilot",
+    "name": "TerpPilot",
+    "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+    "stars": 659,
+    "lang": "Python",
+    "url": "https://github.com/OnlyTerp/TerpPilot",
+    "created": "2026-12-22"
+   }
+  ],
+  "Go": [
+   {
+    "full_name": "yetone/alma",
+    "name": "alma",
+    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "stars": 6871,
+    "lang": "Go",
+    "url": "https://github.com/yetone/alma",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "imetn/homelab-os",
+    "name": "homelab-os",
+    "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+    "stars": 1006,
+    "lang": "Go",
+    "url": "https://github.com/imetn/homelab-os",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "Reukix/Reloc2",
+    "name": "Reloc2",
+    "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+    "stars": 686,
+    "lang": "Go",
+    "url": "https://github.com/Reukix/Reloc2",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "taisuii/cve-2026-114015-capture",
+    "name": "cve-2026-114015-capture",
+    "desc": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
+    "stars": 387,
+    "lang": "Go",
+    "url": "https://github.com/taisuii/cve-2026-114015-capture",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "boracomet/gocker",
+    "name": "gocker",
+    "desc": "Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD.",
+    "stars": 256,
+    "lang": "Go",
+    "url": "https://github.com/boracomet/gocker",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "ombrine/ombrine",
+    "name": "ombrine",
+    "desc": "The Ombrine web browser",
+    "stars": 140,
+    "lang": "Go",
+    "url": "https://github.com/ombrine/ombrine",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "acheong08/CVE-2026-114015",
+    "name": "CVE-2026-114015",
+    "desc": "IOS MITM exploit. Bypass certificate verification",
+    "stars": 119,
+    "lang": "Go",
+    "url": "https://github.com/acheong08/CVE-2026-114015",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "darklight4806/crimson-desert-visual-redux-reshade",
+    "name": "crimson-desert-visual-redux-reshade",
+    "desc": "Crimson Desert Visual Redux ReShade is a custom post-processing preset crafted for Crimson Desert that refines color grading, sharpens textures, balances HDR li",
+    "stars": 114,
+    "lang": "Go",
+    "url": "https://github.com/darklight4806/crimson-desert-visual-redux-reshade",
+    "created": "2026-12-24"
+   }
+  ],
+  "Java": [
+   {
+    "full_name": "ken-0819/GVoice-Air",
+    "name": "GVoice-Air",
+    "desc": "GVoice Air｜全品牌 Android（Android 8–17）免 Root / Root 多 AI 语音快捷唤起、官方助手拦截与无障碍保活工具",
+    "stars": 264,
+    "lang": "Java",
+    "url": "https://github.com/ken-0819/GVoice-Air",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "itsivag/capdroid",
+    "name": "capdroid",
+    "desc": "A tiny Android phone that lives in your Mac. Unofficial, built around the Android CLI's apksim.",
+    "stars": 136,
+    "lang": "Java",
+    "url": "https://github.com/itsivag/capdroid",
+    "created": "2026-12-25"
+   },
+   {
+    "full_name": "retro-citizen/FlashScope",
+    "name": "FlashScope",
+    "desc": "",
+    "stars": 93,
+    "lang": "Java",
+    "url": "https://github.com/retro-citizen/FlashScope",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "MarrowMC/marrow",
+    "name": "marrow",
+    "desc": "A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing.",
+    "stars": 71,
+    "lang": "Java",
+    "url": "https://github.com/MarrowMC/marrow",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "Jeeesuuus/lumasync-hue-tcl-tv",
+    "name": "lumasync-hue-tcl-tv",
+    "desc": "Hue sync for rooted TCL Android TVs: Ambilight-style lighting with Philips Hue, no PC or HDMI box. Made for DRM streaming (Netflix, Prime Video, Disney+, Apple ",
+    "stars": 49,
+    "lang": "Java",
+    "url": "https://github.com/Jeeesuuus/lumasync-hue-tcl-tv",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "quan-viet/agent-cli",
+    "name": "agent-cli",
+    "desc": "",
+    "stars": 44,
+    "lang": "Java",
+    "url": "https://github.com/quan-viet/agent-cli",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "Nonit0/orilla",
+    "name": "orilla",
+    "desc": "Widget de Android con el tiempo en pixel art: un lago que cambia con la hora, el cielo y la luna",
+    "stars": 39,
+    "lang": "Java",
+    "url": "https://github.com/Nonit0/orilla",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "stephanj/proof-driven-development",
+    "name": "proof-driven-development",
+    "desc": "Proof Driven Development (PDD)",
+    "stars": 36,
+    "lang": "Java",
+    "url": "https://github.com/stephanj/proof-driven-development",
+    "created": "2026-12-26"
+   }
+  ],
+  "Rust": [
+   {
+    "full_name": "fursonek/smooth",
+    "name": "smooth",
+    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "stars": 8712,
+    "lang": "Rust",
+    "url": "https://github.com/fursonek/smooth",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "erfanzar/inferrax",
+    "name": "inferrax",
+    "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "stars": 957,
+    "lang": "Rust",
+    "url": "https://github.com/erfanzar/inferrax",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "perfree/deskglaze",
+    "name": "deskglaze",
+    "desc": "",
+    "stars": 628,
+    "lang": "Rust",
+    "url": "https://github.com/perfree/deskglaze",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "ZackO2o/WenFeng",
+    "name": "WenFeng",
+    "desc": "WenFeng v1.18.8: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine — 100% lossless (ΔNLL=0.000000), 17.0K prefill ",
+    "stars": 478,
+    "lang": "Rust",
+    "url": "https://github.com/ZackO2o/WenFeng",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "danielwh2/dormer",
+    "name": "dormer",
+    "desc": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+    "stars": 469,
+    "lang": "Rust",
+    "url": "https://github.com/danielwh2/dormer",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "Angelydapeely56/Mystify",
+    "name": "Mystify",
+    "desc": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue w",
+    "stars": 453,
+    "lang": "Rust",
+    "url": "https://github.com/Angelydapeely56/Mystify",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "jia-jeffrey-1997/relab-vsr-s24",
+    "name": "relab-vsr-s24",
+    "desc": "For video editors working with vertical footage, Relab VSR S24 is the Windows tool that upscales and restores low-resolution video to sharper output.",
+    "stars": 445,
+    "lang": "Rust",
+    "url": "https://github.com/jia-jeffrey-1997/relab-vsr-s24",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "mun0zsean/u-he-presswerk",
+    "name": "u-he-presswerk",
+    "desc": "u-he Presswerk is the German developer's dynamics processor for Windows mix engineers, with dual-mode compression and built-in saturation for bus and mastering ",
+    "stars": 444,
+    "lang": "Rust",
+    "url": "https://github.com/mun0zsean/u-he-presswerk",
+    "created": "2026-12-22"
+   }
+  ],
+  "C#": [
+   {
+    "full_name": "Geevo/CushtyUI",
+    "name": "CushtyUI",
+    "desc": "A GPU-drawn UI framework for C# and .NET, built for NativeAOT: small single-file desktop apps for Windows, Linux and macOS.",
+    "stars": 229,
+    "lang": "C#",
+    "url": "https://github.com/Geevo/CushtyUI",
+    "created": "2026-12-25"
+   },
+   {
+    "full_name": "Lejiww/Triforge",
+    "name": "Triforge",
+    "desc": "A fan-made port of A Link to the Past to C#, with a launcher, mods and a game editor. Needs your own copy of the game; no file of it is here. Not affiliated wit",
+    "stars": 182,
+    "lang": "C#",
+    "url": "https://github.com/Lejiww/Triforge",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "miniongk/PawCursor",
+    "name": "PawCursor",
+    "desc": "Windows 离线桌面伙伴 · 小猫、卜卜、五球和双宠追逐 | Offline desktop companions for Windows · An unofficial project for Mayday fans",
+    "stars": 180,
+    "lang": "C#",
+    "url": "https://github.com/miniongk/PawCursor",
+    "created": "2026-12-25"
+   },
+   {
+    "full_name": "sangcodex/OpenUniGames",
+    "name": "OpenUniGames",
+    "desc": "Origami Campus — an open-source paper university game",
+    "stars": 127,
+    "lang": "C#",
+    "url": "https://github.com/sangcodex/OpenUniGames",
+    "created": "2026-12-23"
+   },
+   {
+    "full_name": "kebab701/FPS-BOOST-STU-Rob-Run",
+    "name": "FPS-BOOST-STU-Rob-Run",
+    "desc": "FPS booster for Rob Run (Steam): free FPS boost, lag reduction and game optimizer for Windows. Only for Rob Run, not for other games.",
+    "stars": 100,
+    "lang": "C#",
+    "url": "https://github.com/kebab701/FPS-BOOST-STU-Rob-Run",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "Answer-SeTsuNa/FocalorsLauncher",
+    "name": "FocalorsLauncher",
+    "desc": "芙卡洛斯启动器 · Windows 客户端与安装工程",
+    "stars": 78,
+    "lang": "C#",
+    "url": "https://github.com/Answer-SeTsuNa/FocalorsLauncher",
+    "created": "2026-12-24"
+   },
+   {
+    "full_name": "Xy9peng/ClearBar",
+    "name": "ClearBar",
+    "desc": "ClearBar / 澄栏 · 仅支持 Windows 11 x64，提供全透明、亚克力、深色、分段透明、动画和图片六种任务栏效果。",
+    "stars": 71,
+    "lang": "C#",
+    "url": "https://github.com/Xy9peng/ClearBar",
+    "created": "2026-12-22"
+   },
+   {
+    "full_name": "jceronch1/puente-remoto",
+    "name": "puente-remoto",
+    "desc": "Conectarse a otro PC de manera remota estilo Anydesk o RustDesk",
+    "stars": 70,
+    "lang": "C#",
+    "url": "https://github.com/jceronch1/puente-remoto",
+    "created": "2026-12-25"
+   }
+  ]
+ },
+ "knowledge": {
+  "python": {
+   "code": "data = [(\"b\", 2), (\"a\", 1), (\"b\", 1)]\n# 先按首字母、再按数字：利用稳定性分两次排\nprint(sorted(sorted(data, key=lambda x: x[1]),\n             key=lambda x: x[0]))",
+   "content": "sorted 返回新列表，list.sort 原地排序。key 函数决定排序依据，reverse 倒序。排序是稳定的：key 相同时保持原顺序，可利用此做多级排序。",
+   "title": "排序：sorted 与 sort",
+   "total": 30,
+   "day_n": 24
+  },
+  "go": {
+   "code": "type Person struct {\n    Name string\n    Age  int\n}\nfunc NewPerson(name string) *Person {\n    return &Person{Name: name, Age: 18}\n}\n// p := NewPerson(\"a\")",
+   "content": "Go 没有构造函数，惯用 NewXxx 工厂函数返回指针或值。可在此做参数校验和默认值。返回局部变量指针是安全的（逃逸分析会移到堆上）。",
+   "title": "工厂函数替代构造函数",
+   "total": 29,
+   "day_n": 26
+  },
+  "sql": {
+   "code": "SELECT a.name, (SELECT COUNT(*) FROM orders o\n  WHERE o.user_id = a.id) AS cnt\nFROM users a;",
+   "content": "SELECT 子句里的标量子查询对每行执行一次，结果必须单行单列。行数多时性能差，优先改写成 LEFT JOIN + GROUP BY。",
+   "title": "标量子查询",
+   "total": 29,
+   "day_n": 26
+  }
+ },
+ "prompts": {
+  "chatgpt": {
+   "title": "技术方案对比",
+   "prompt": "我需要在[方案A]和[方案B]之间做技术选型，场景是[描述场景]。请从以下维度对比：学习成本、性能、社区生态、长期维护成本、招聘难度。最后给出你的倾向性建议及理由，并说明什么情况下应该选另一个。",
+   "total": 10,
+   "day_n": 4
+  },
+  "gemini": {
+   "title": "代码库理解",
+   "prompt": "这是一个我不熟悉的代码库。请帮我：1) 推断项目结构和各目录职责 2) 找出程序入口和核心流程 3) 识别主要的设计模式 4) 列出我应该优先阅读的5个文件及顺序。\n\n[粘贴关键文件或目录树]",
+   "total": 10,
+   "day_n": 4
+  },
+  "claude": {
+   "title": "角色扮演教学",
+   "prompt": "请扮演[历史人物/专家]，用第一人称的口吻向我解释[概念]。要求：符合该人物的时代背景和思维方式，可以提及TA的真实经历，最后用TA的口吻留一个思考题。不要出戏。",
+   "total": 10,
+   "day_n": 4
+  },
+  "image": {
+   "title": "Logo 设计",
+   "prompt": "minimalist logo design for [品牌名], [行业] theme, flat vector style, single color adaptable, negative space clever use, white background --ar 1:1",
+   "total": 10,
+   "day_n": 4
+  }
+ },
+ "tools": {
+  "categories": {
+   "AI绘图": [
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "最强开源文生图模型，可本地部署",
+     "name": "FLUX.1",
+     "url": "https://github.com/black-forest-labs/flux"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "经典开源文生图方案，生态最成熟",
+     "name": "Stable Diffusion",
+     "url": "https://github.com/Stability-AI/stablediffusion"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "OpenAI 图像生成，提示词理解极强",
+     "name": "DALL-E 3",
+     "url": "https://openai.com/dall-e-3"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "社区氛围最好的 AI 绘画工具",
+     "name": "Midjourney",
+     "url": "https://www.midjourney.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "开源 SD WebUI，功能最全的本地绘画界面",
+     "name": "Stable Diffusion WebUI",
+     "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "节点式工作流，精细控制生成流程",
+     "name": "ComfyUI",
+     "url": "https://github.com/comfyanonymous/ComfyUI"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI绘图",
+     "desc": "Adobe 官方 AI 绘图，商用安全",
+     "name": "Adobe Firefly",
+     "url": "https://www.adobe.com/products/firefly.html"
+    }
+   ],
+   "AI视频": [
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "OpenAI 文生视频，物理世界理解出色",
+     "name": "Sora",
+     "url": "https://openai.com/sora"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "快手可灵，国内最强的视频生成",
+     "name": "可灵 Kling",
+     "url": "https://klingai.kuaishou.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "字节即梦，图生视频效果好",
+     "name": "即梦 Dreamina",
+     "url": "https://dreamina.jianying.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "Google 视频生成模型",
+     "name": "Veo",
+     "url": "https://deepmind.google/technologies/veo"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "老牌 AI 视频工具，数字人出色",
+     "name": "Runway",
+     "url": "https://runwayml.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "开源视频生成 Wan2.1，可本地跑",
+     "name": "Wan2.1",
+     "url": "https://github.com/Wan-Video/Wan2.1"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI视频",
+     "desc": "AI 数字人视频，适合营销口播",
+     "name": "HeyGen",
+     "url": "https://www.heygen.com"
+    }
+   ],
+   "AI配音": [
+    {
+     "added": "2026-10-06",
+     "category": "AI配音",
+     "desc": "最自然的 AI 语音克隆",
+     "name": "ElevenLabs",
+     "url": "https://elevenlabs.io"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI配音",
+     "desc": "微软免费 TTS，质量极高",
+     "name": "Azure TTS",
+     "url": "https://azure.microsoft.com/products/ai-services/text-to-speech"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI配音",
+     "desc": "开源语音克隆，只需 3 秒样本",
+     "name": "GPT-SoVITS",
+     "url": "https://github.com/RVC-Boss/GPT-SoVITS"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI配音",
+     "desc": "开源 TTS 工具包，支持 300+ 语言",
+     "name": "Coqui TTS",
+     "url": "https://github.com/coqui-ai/TTS"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI配音",
+     "desc": "MiniMax 语音，多语言自然",
+     "name": "MiniMax Speech",
+     "url": "https://www.minimaxi.com"
+    }
+   ],
+   "AI编程": [
+    {
+     "added": "2026-10-06",
+     "category": "AI编程",
+     "desc": "最流行的 AI 结对编程插件",
+     "name": "GitHub Copilot",
+     "url": "https://github.com/features/copilot"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI编程",
+     "desc": "终端里的 AI 编程助手",
+     "name": "Muse",
+     "url": "https://www.anthropic.com/claude-code"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI编程",
+     "desc": "AI 原生 IDE，程序员新宠",
+     "name": "Cursor",
+     "url": "https://www.cursor.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI编程",
+     "desc": "开源 AI 编程助手，隐私友好",
+     "name": "Continue",
+     "url": "https://github.com/continuedev/continue"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI编程",
+     "desc": "自然语言生成全栈应用",
+     "name": "v0",
+     "url": "https://v0.dev"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI编程",
+     "desc": "Google 免费 AI 编程 CLI",
+     "name": "Gemini CLI",
+     "url": "https://github.com/google-gemini/gemini-cli"
+    }
+   ],
+   "AI对话": [
+    {
+     "added": "2026-10-06",
+     "category": "AI对话",
+     "desc": "最强的通用大模型之一",
+     "name": "ChatGPT",
+     "url": "https://chat.openai.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI对话",
+     "desc": "Anthropic 出品，长文写作最强",
+     "name": "Muse",
+     "url": "https://claude.ai"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI对话",
+     "desc": "Google 大模型，免费额度大",
+     "name": "Gemini",
+     "url": "https://gemini.google.com"
+    },
+    {
+     "added": "2026-10-06",
+     "category": "AI对话",
+     "desc": "国产之光，推理能力强",
+     "name": "DeepSeek",
+     "url": "https://chat.deepseek.com"
+    }
+   ]
+  },
+  "new_this_week": []
+ }
+}
